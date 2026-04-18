@@ -1,0 +1,24 @@
+{
+  "name": "gen-ai",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@langchain/core": "^1.1.36",
+    "@langchain/mistralai": "^1.0.7",
+    "@tavily/core": "^0.7.2",
+    "dotenv": "^17.3.1",
+    "langchain": "^1.2.37",
+    "nodemailer": "^8.0.4",
+    "nodemon": "^3.1.14",
+    "zod": "^4.3.6"
+  }
+}
